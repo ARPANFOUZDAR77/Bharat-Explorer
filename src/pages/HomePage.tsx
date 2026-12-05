@@ -78,17 +78,17 @@ export const HomePage: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-[#101D2B] via-transparent to-[#101D2B]/50" />
         </div>
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-          <div className="max-w-3xl space-y-6">
-            <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#D99B48]">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20 lg:py-28">
+          <div className="max-w-3xl space-y-5 sm:space-y-6">
+            <div className="inline-flex items-center gap-2 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.15em] sm:tracking-[0.2em] text-[#D99B48]">
               <span>BHARAT EXPLORER · Discover India. Explore Beyond the Ordinary.</span>
             </div>
 
-            <h1 className="font-serif-display text-4xl sm:text-6xl lg:text-7xl font-bold leading-[1.06] text-[#F8F7F3]">
+            <h1 className="font-serif-display text-3xl sm:text-6xl lg:text-7xl font-bold leading-[1.08] text-[#F8F7F3]">
               Discover the Incredible India
             </h1>
 
-            <p className="text-lg sm:text-xl text-[#F8F7F3]/85 leading-relaxed max-w-2xl">
+            <p className="text-base sm:text-xl text-[#F8F7F3]/85 leading-relaxed max-w-2xl">
               From the Himalayas to the Indian Ocean, find your next adventure across{' '}
               <span className="text-[#D99B48] font-semibold">{DATASET_OVERVIEW.uniqueDestinations} verified destinations</span>,{' '}
               <span className="text-[#D99B48] font-semibold">{DATASET_OVERVIEW.uniqueStates} states</span>, and{' '}
@@ -533,7 +533,7 @@ export const HomePage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           {/* Tourism Statistics Preview (7 cols) */}
-          <div className="lg:col-span-7 bg-[#101D2B] text-[#F8F7F3] rounded-3xl p-8 flex flex-col justify-between border border-[#101D2B]">
+          <div className="lg:col-span-7 bg-[#101D2B] text-[#F8F7F3] rounded-3xl p-5 sm:p-8 flex flex-col justify-between border border-[#101D2B]">
             <div>
               <span className="text-xs font-semibold uppercase tracking-widest text-[#D99B48]">
                 07 · Empirical Tourism Intelligence
@@ -606,7 +606,7 @@ export const HomePage: React.FC = () => {
           </div>
 
           {/* Explore India Map Preview (5 cols) */}
-          <div className="lg:col-span-5 bg-[#244C3B] text-[#F8F7F3] rounded-3xl p-8 flex flex-col justify-between border border-[#244C3B]">
+          <div className="lg:col-span-5 bg-[#244C3B] text-[#F8F7F3] rounded-3xl p-5 sm:p-8 flex flex-col justify-between border border-[#244C3B]">
             <div>
               <span className="text-xs font-semibold uppercase tracking-widest text-[#D99B48]">
                 08 · Spatial Discovery

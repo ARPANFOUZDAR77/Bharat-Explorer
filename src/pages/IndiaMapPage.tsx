@@ -101,7 +101,7 @@ export const IndiaMapPage: React.FC = () => {
             Explore India Interactive Map
           </h1>
           <p className="text-sm text-[#101D2B]/70 mt-1 max-w-2xl">
-            Explore all {UNIQUE_DESTINATIONS.length} destinations across 21 states and union territories. Click any marker or state summary to inspect real Wikimedia photographs, visitor statistics, and daily budgets.
+            Explore all {UNIQUE_DESTINATIONS.length} destinations across {ALL_STATES.length} states and union territories. Click any marker or state summary to inspect real Wikimedia photographs, visitor statistics, and daily budgets.
           </p>
         </div>
 

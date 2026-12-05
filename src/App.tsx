@@ -56,17 +56,17 @@ const MainRouter: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8F7F3] text-[#101D2B]">
+    <div className="min-h-screen w-full max-w-[100vw] overflow-x-hidden flex flex-col bg-[#F8F7F3] text-[#101D2B] pb-14 md:pb-0">
       <Navbar />
-      <main className="flex-1">{renderPage()}</main>
+      <main className="flex-1 w-full max-w-full overflow-x-hidden">{renderPage()}</main>
       <Footer />
       <SurpriseMeModal />
 
       {/* Non-blocking Toast Notification */}
       {toastMessage && (
-        <div className="fixed bottom-5 right-5 z-50 bg-[#101D2B] text-[#F8F7F3] border border-[#D99B48]/50 px-4 py-3 rounded-xl shadow-2xl text-xs font-medium flex items-center gap-2.5 animate-fade-in no-print">
-          <span className="w-2 h-2 rounded-full bg-[#D99B48]" />
-          <span>{toastMessage}</span>
+        <div className="fixed bottom-16 md:bottom-5 right-3 sm:right-5 left-3 sm:left-auto z-50 bg-[#101D2B] text-[#F8F7F3] border border-[#D99B48]/50 px-4 py-3 rounded-xl shadow-2xl text-xs font-medium flex items-center gap-2.5 animate-fade-in no-print">
+          <span className="w-2 h-2 rounded-full bg-[#D99B48] shrink-0" />
+          <span className="break-words">{toastMessage}</span>
         </div>
       )}
     </div>

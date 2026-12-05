@@ -111,12 +111,12 @@ export const ComparisonPage: React.FC = () => {
         </div>
 
         {/* Add Destination to Compare Bar */}
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 w-full lg:w-auto max-w-full">
           <select
             value={selectedToAdd}
             onChange={(e) => setSelectedToAdd(e.target.value)}
             disabled={comparedDestinations.length >= 4}
-            className="bg-white border border-[#101D2B]/15 rounded-xl px-3 py-2.5 text-xs font-medium disabled:opacity-50"
+            className="w-full sm:w-auto max-w-full min-w-0 bg-white border border-[#101D2B]/15 rounded-xl px-3 py-2.5 text-xs font-medium disabled:opacity-50"
           >
             {UNIQUE_DESTINATIONS.map((d) => (
               <option key={d.id} value={d.id} disabled={compareList.includes(d.id)}>

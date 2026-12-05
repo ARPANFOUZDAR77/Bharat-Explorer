@@ -205,11 +205,11 @@ export const TripPlannerPage: React.FC = () => {
         </div>
 
         {/* Saved Trips Switcher */}
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 w-full lg:w-auto max-w-full">
           <select
             value={draftTrip.id}
             onChange={(e) => setActiveTripId(e.target.value)}
-            className="bg-white border border-[#101D2B]/15 rounded-xl px-3.5 py-2.5 text-xs font-semibold text-[#101D2B]"
+            className="w-full sm:w-auto max-w-full min-w-0 bg-white border border-[#101D2B]/15 rounded-xl px-3.5 py-2.5 text-xs font-semibold text-[#101D2B]"
           >
             {savedTrips.map((t) => (
               <option key={t.id} value={t.id}>
@@ -339,11 +339,11 @@ export const TripPlannerPage: React.FC = () => {
             </div>
 
             {/* Add Destination Selector */}
-            <div className="flex flex-col sm:flex-row gap-2.5">
+            <div className="flex flex-col sm:flex-row gap-2.5 w-full max-w-full">
               <select
                 value={selectedDestToAdd}
                 onChange={(e) => setSelectedDestToAdd(e.target.value)}
-                className="flex-1 bg-[#F8F7F3] border border-[#101D2B]/15 rounded-xl px-3 py-2.5 text-xs font-medium"
+                className="w-full max-w-full min-w-0 flex-1 bg-[#F8F7F3] border border-[#101D2B]/15 rounded-xl px-3 py-2.5 text-xs font-medium"
               >
                 {UNIQUE_DESTINATIONS.map((d) => (
                   <option key={d.id} value={d.id}>

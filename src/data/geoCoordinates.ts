@@ -31,6 +31,21 @@ export const STATE_COORDINATES: Record<string, { lat: number; lng: number; zoom:
   'West Bengal': { lat: 23.8103, lng: 87.9500, zoom: 7, region: 'Eastern India' },
   'Ladakh': { lat: 34.2268, lng: 77.5619, zoom: 7, region: 'Trans-Himalayas' },
   'Sikkim': { lat: 27.3389, lng: 88.6065, zoom: 9, region: 'Eastern Himalayas' },
+  'Andhra Pradesh': { lat: 15.9129, lng: 79.7400, zoom: 7, region: 'Southern India' },
+  'Arunachal Pradesh': { lat: 28.2180, lng: 94.7278, zoom: 7, region: 'North East Himalayas' },
+  'Bihar': { lat: 25.0961, lng: 85.3131, zoom: 7, region: 'Eastern Plains' },
+  'Chhattisgarh': { lat: 21.2787, lng: 81.8661, zoom: 7, region: 'Central India' },
+  'Haryana': { lat: 29.0588, lng: 76.0856, zoom: 8, region: 'Northern Plains' },
+  'Jharkhand': { lat: 23.6102, lng: 85.2799, zoom: 7, region: 'Eastern Plateau' },
+  'Manipur': { lat: 24.6637, lng: 93.9063, zoom: 8, region: 'North East India' },
+  'Mizoram': { lat: 23.1645, lng: 92.9376, zoom: 8, region: 'North East India' },
+  'Nagaland': { lat: 26.1584, lng: 94.5624, zoom: 8, region: 'North East India' },
+  'Telangana': { lat: 18.1124, lng: 79.0193, zoom: 7, region: 'Southern Deccan' },
+  'Tripura': { lat: 23.9408, lng: 91.9882, zoom: 8, region: 'North East India' },
+  'Puducherry': { lat: 11.9416, lng: 79.8083, zoom: 10, region: 'Coromandel Coast' },
+  'Lakshadweep': { lat: 10.5667, lng: 72.6417, zoom: 8, region: 'Arabian Sea Atolls' },
+  'Chandigarh': { lat: 30.7333, lng: 76.7794, zoom: 11, region: 'Northern Union Territory' },
+  'Dadra and Nagar Haveli and Daman and Diu': { lat: 20.4283, lng: 72.8397, zoom: 9, region: 'Western Coast' },
 };
 
 export const DISTRICT_COORDINATES: Record<string, [number, number]> = {
