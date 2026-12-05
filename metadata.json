@@ -1,0 +1,6 @@
+{
+  "name": "Bharat Explorer",
+  "description": "Discover India. Explore Beyond the Ordinary. Complete Indian tourism discovery, interactive map, travel budget planner, and analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
